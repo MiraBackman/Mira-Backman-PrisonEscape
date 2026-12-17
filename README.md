@@ -6,41 +6,41 @@ This features a mini game where your answers have consequences. Your goal is to 
 The following includes an example of how the game may work:
 (failed attempt)
 You see the outline of a mirror on the other side of the room, do you walk up to it?
--yes
+(yes)
 You look around, you notice a couple boxes. Do you look inside?
--no
+(no)
 You stand put. It gets you nowhere, are you certain?
--yes
+(yes)
 Maybe It's best if I look around some more..
 I spin around and notice something shining by the small window. Do I dare look?
--yes
+(yes)
 Suddenly I see something just outside of the bars, if only i could reach it.. Maybe It's worth trying?
--yes
+(yes)
 now It's time for a plan.
--yes
+(yes)
 Which is the best way? 1, 2, 3 or 4?
--4
+(4)
 Do you decide to make a run for it? yes or no?
--yes
+(yes)
 They catch you..
 
 (Successful attempt)
 You see the outline of a mirror on the other side of the room, do you walk up to it?
--yes
+(yes)
 You look around, you notice a couple boxes. Do you look inside?
--no
+(no)
 You stand put. It gets you nowhere, are you certain?
--yes
+(yes)
 Maybe It's best if I look around some more..
 I spin around and notice something shining by the small window. Do I dare look?
--yes
+(yes)
 Suddenly I see something just outside of the bars, if only i could reach it.. Maybe It's worth trying?
--no
+(no)
 Do you dare try?
--no
+(no)
 Now It's time for a plan.
--yes
+(yes)
 Which is the best way? 1, 2, 3 or 4?
--2
+(2)
 You made it!
 
